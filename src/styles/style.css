@@ -1,27 +1,29 @@
 @import url("./global.css");
 
 /* ---------------- HEADER -------------------- */
-header{
+header {
     display: flex;
     justify-content: space-around;
     align-items: center;
     background-color: var(--color-purple900);
     padding: 15px 0;
 }
-.menu{
+
+.menu {
     display: flex;
     gap: 25px;
-    list-style: none 
+    list-style: none
 }
 
 .menu li a {
     color: var(--color-white);
-    text-decoration: none ;
+    text-decoration: none;
     text-transform: uppercase;
     font-family: var(--font-title);
-    font-size:20px;
+    font-size: 20px;
 }
-.btnLogin{
+
+.btnLogin {
     color: var(--color-white);
     background-color: var(--color-purple500);
     font-family: var(--font-title);
@@ -31,7 +33,7 @@ header{
     font-size: 20px;
 }
 
-main{
+main {
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -41,17 +43,19 @@ main{
     height: 80vh;
     background-image: url("../assets/images/ilustrationMain.svg");
     background-repeat: no-repeat;
-    background-size:cover;
+    background-size: cover;
 }
-h1{
+
+h1 {
     color: var(--color-white);
     font-size: 80px;
     text-transform: uppercase;
     font-family: var(--font-title);
     width: 303px;
-    line-height: 68px; 
+    line-height: 68px;
 }
-main p{
+
+main p {
     color: var(--color-white);
     font-family: var(--font-body);
     font-size: 18px;
@@ -59,7 +63,9 @@ main p{
     margin-bottom: 20px;
 
 }
-.btnPrimary, .btnSecondary{
+
+.btnPrimary,
+.btnSecondary {
     color: var(--color-white);
     font-family: var(--font-title);
     text-decoration: none;
@@ -69,32 +75,37 @@ main p{
     border-radius: 5px;
 }
 
-.btnPrimary{
+.btnPrimary {
     background-color: var(--color-purple500);
 }
-.btnSecondary{
+
+.btnSecondary {
     border: 1px solid var(--color-white);
 }
-    /* ---------------- SECTION SHOWING AND MOVIES -------------------- */
 
-.section-showing{
+/* ---------------- SECTION SHOWING AND MOVIES -------------------- */
+
+.section-showing {
     display: flex;
-    gap:10px;
+    gap: 10px;
     flex-direction: column;
     align-items: center;
     padding: 60px 0;
     background-color: rgb(32, 16, 32);
 }
-.showing-container-movies, .showing-content{
-    width:1070px;
+
+.showing-container-movies,
+.showing-content {
+    width: 1070px;
 }
-.showing-content span{
+
+.showing-content span {
     color: var(--color-purple300);
-    font-family: var( --font-title);
+    font-family: var(--font-title);
     font-size: 18px;
 }
 
-.showing-content h2{
+.showing-content h2 {
     color: var(--color-white);
     font-family: var(--font-title);
     font-size: 35px;
@@ -102,43 +113,44 @@ main p{
     line-height: 25px;
 }
 
-.showing-container-movies{
+.showing-container-movies {
     display: flex;
     gap: 18px;
 }
 
-.card-movies h3{
+.card-movies h3 {
     color: var(--color-white);
     font-family: var(--font-title);
     font-weight: 400;
-    font-size: 18px;   
+    font-size: 18px;
     line-height: 12px;
 }
 
-.movies-details{
+.movies-details {
     display: flex;
     justify-content: space-between;
 }
 
-.movies-details span{
+.movies-details span {
     color: var(--color-purple300);
     font-family: var(--font-title);
     font-size: 12px;
 }
 
-.movie-avaliation{
+.movie-avaliation {
     display: flex;
     align-items: center;
     gap: 2px;
 }
 
-.movie-avaliation span{
+.movie-avaliation span {
     color: var(--color-yellow);
     font-size: 12px;
     font-family: var(--font-title);
     font-weight: 400;
 }
-.section-family-promotions{
+
+.section-family-promotions {
     display: flex;
     background-image: url("../assets/images/promotions-section.svg");
     flex-direction: column;
@@ -148,26 +160,29 @@ main p{
     padding-left: 100px;
     height: 80vh;
     background-repeat: no-repeat;
-    background-size:cover;
+    background-size: cover;
     color: var(--color-white);
 }
-h2{
+
+h2 {
     font-family: var(--font-title);
     text-transform: uppercase;
     font-size: 45px;
     width: 324px;
-    line-height: 40px; 
-    
+    line-height: 40px;
+
 }
-section p{
+
+section p {
     font-family: var(--font-body);
     color: var(--color-white);
     font-size: 18px;
     width: 447px;
     margin-bottom: 20px;
-    
+
 }
-.btn-view-promotions{
+
+.btn-view-promotions {
     color: var(--color-white);
     background-color: var(--color-purple500);
     font-family: var(--font-title);
@@ -177,3 +192,134 @@ section p{
     font-size: 20px;
 }
 
+/* -------------SECTION SHORTLY------------------- */
+
+.section-shortly {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 0;
+    background-color: rgb(32, 16, 32);
+}
+
+.container-shortly-movies,
+.shortly-content {
+    width: 1070px;
+}
+
+.shortly-content span {
+    color: var(--color-purple300);
+    font-family: var(--font-title);
+    font-size: 18px;
+}
+
+.shortly-content h2 {
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: 35 px;
+    font-weight: 400;
+    line-height: 25px;
+}
+
+.container-shortly-movies {
+    display: flex;
+    gap: 18px;
+}
+
+.card-movies h3 {
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 12px;
+}
+
+.movie-details {
+    display: flex;
+    justify-content: space-between;
+}
+
+.movie-details span {
+    color: var(--color-purple300);
+    font-family: var(--font-title);
+    font-size: 12px;
+}
+
+.movie-avaliation {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.movie-avaliation span {
+    color: var(--color-yellow);
+    font-size: 12px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+/* ---------------- SECTION Differentials----------------------- */
+.section-differentials {
+    background-color: var(--color-black);
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.differentials-content>span {
+    color: var(--color-purple300);
+    font-family: var(--font-title);
+    font-size: 18px;
+}
+
+/*Esse sinal de maior indica que é para estilizar so o filho direto */
+.differentials-content h2 {
+    color: var(--color-white);
+    font-size: 35px;
+    font-family: var(--font-title);
+    font-weight: 400px;
+    /*uma fonte regular tem tamanho 400*/
+
+}
+
+.differentials-content h2 span {
+    color: var(--color-purple300);
+
+}
+
+.differentials-container-cards {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+}
+
+.differentials-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--color-dark);
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 5px;
+
+}
+
+.differentials-card h3 {
+    color: var(--color-purple400);
+    font-size: 25px;
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.differentials-card p {
+    font-family: var(--font-body);
+    color: var(--color-white);
+    font: size 16px;
+    width: 234px;
+
+}
